@@ -1,0 +1,18 @@
+# Xcode / SwiftPM build artifacts
+.build/
+DerivedData/
+.swiftpm/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcworkspace/xcuserdata/
+xcuserdata/
+
+# Local signing & private configuration
+scripts/resign.env
+scripts/*.log
+*.mobileprovision
+*.p12
+*.cer
+
+# macOS
+.DS_Store

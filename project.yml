@@ -1,0 +1,116 @@
+name: PassiveStressTracker
+options:
+  bundleIdPrefix: com.yourname
+  deploymentTarget:
+    iOS: "17.0"
+    watchOS: "10.0"
+  xcodeVersion: "16.0"
+  generateEmptyDirectories: false
+
+packages:
+  StressCore:
+    path: ./StressCore
+
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    SWIFT_STRICT_CONCURRENCY: targeted
+    DEVELOPMENT_TEAM: YOUR_TEAM_ID
+
+targets:
+  PassiveStressTracker:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: AppSources/Shared
+      - path: AppSources/iOS
+      - path: AppSources/Resources/Assets.xcassets
+    dependencies:
+      - package: StressCore
+      - target: PassiveStressTrackerWatch
+        embed: true
+      # 免費 Personal Team 暫不支援 App Groups，先停用嵌入以節省簽章額度並避免空白通知卡片
+      # - target: BedtimeWrapUpExtension
+      #   embed: true
+    entitlements:
+      path: Config/PassiveStressTracker.entitlements
+      properties:
+        com.apple.developer.healthkit: true
+        com.apple.developer.healthkit.background-delivery: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.yourname.passivestress
+        INFOPLIST_KEY_CFBundleDisplayName: 生理節律
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    info:
+      path: Config/PassiveStressTracker-Info.plist
+      properties:
+        UILaunchScreen: {}
+        UIBackgroundModes:
+          - fetch
+          - processing
+        BGTaskSchedulerPermittedIdentifiers:
+          - com.yourname.passivestress.refresh
+        NSHealthShareUsageDescription: 讀取心率、HRV 與睡眠生命徵象，以全被動本機演算法分析每日自律神經壓力節律。
+
+  PassiveStressTrackerWatch:
+    type: application
+    platform: watchOS
+    deploymentTarget: "10.0"
+    sources:
+      - path: AppSources/Shared/AppGroupStore.swift
+      - path: AppSources/Shared/HealthKitManager.swift
+      - path: AppSources/Shared/WatchConfigSync.swift
+      - path: AppSources/Shared/MockDataSeeder.swift
+      - path: AppSources/WatchApp
+      - path: AppSources/Resources/Assets.xcassets
+    dependencies:
+      - package: StressCore
+    entitlements:
+      path: Config/PassiveStressTrackerWatch.entitlements
+      properties:
+        com.apple.developer.healthkit: true
+        com.apple.developer.healthkit.background-delivery: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.yourname.passivestress.watchkitapp
+        INFOPLIST_KEY_CFBundleDisplayName: 生理節律
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        SKIP_INSTALL: YES
+    info:
+      path: Config/PassiveStressTrackerWatch-Info.plist
+      properties:
+        WKApplication: true
+        WKCompanionAppBundleIdentifier: com.yourname.passivestress
+        NSHealthShareUsageDescription: 按需讀取今日心率、HRV 與步數以於手錶呈現壓力曲線與近 7 日趨勢。
+        NSHealthUpdateUsageDescription: 僅於 1 分鐘減壓呼吸引導時啟動前景光學心率量測，結束後立即捨棄紀錄。
+
+  BedtimeWrapUpExtension:
+    type: app-extension
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: AppSources/Shared/AppGroupStore.swift
+      - path: AppSources/NotificationExtension
+    dependencies:
+      - package: StressCore
+    entitlements:
+      path: Config/BedtimeWrapUpExtension.entitlements
+      properties: {}
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.yourname.passivestress.BedtimeWrapUpExtension
+        INFOPLIST_KEY_CFBundleDisplayName: 睡前節律預覽
+        SKIP_INSTALL: YES
+    info:
+      path: Config/BedtimeWrapUpExtension-Info.plist
+      properties:
+        CFBundleDisplayName: 睡前節律預覽
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.usernotifications.content-extension
+          NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).NotificationViewController
+          NSExtensionAttributes:
+            UNNotificationExtensionCategory: BEDTIME_WRAPUP
+            UNNotificationExtensionDefaultContentHidden: false
+            UNNotificationExtensionInitialContentSizeRatio: 0.65

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.yourname.passivestress.resign</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/bin/zsh</string>
+        <string>__REPO_ROOT__/scripts/smart_resign.sh</string>
+    </array>
+
+    <!-- 每 2 小時（7200 秒）輕量檢查一次是否接近到期且裝置已連線 -->
+    <key>StartInterval</key>
+    <integer>7200</integer>
+
+    <key>RunAtLoad</key>
+    <true/>
+
+    <key>StandardOutPath</key>
+    <string>__REPO_ROOT__/scripts/resign_launchd.log</string>
+
+    <key>StandardErrorPath</key>
+    <string>__REPO_ROOT__/scripts/resign_launchd.log</string>
+</dict>
+</plist>

@@ -1,0 +1,729 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		022C7A7944E3D1C738E256A3 /* DailyHistoryCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = D041711AFEEE2061E3AC7FD4 /* DailyHistoryCache.swift */; };
+		1C9D5F09EF68B99ACE6E57F5 /* PassiveStressTrackerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1C786D006DBBB7250CE5BC7 /* PassiveStressTrackerApp.swift */; };
+		1CBA03F9CDD2FBF56964E6AB /* StressTimelineChartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD836DC0A8C83A0089B86688 /* StressTimelineChartView.swift */; };
+		21CB9EB79CB0B690F3CA15CC /* WrapUpNotificationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9444D53FB199D873DD7494EC /* WrapUpNotificationView.swift */; };
+		271C3BACBC155B2B4C326BE5 /* AppGroupStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7274B090DF0EBE7DC93E5D8 /* AppGroupStore.swift */; };
+		32E60F28B9D35BDCEE8CE6BB /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F27BA30C5570330B66651F2 /* NotificationManager.swift */; };
+		3811044BE0ED03BC82C814B3 /* NotificationViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B2423368FABF2A70C042C95 /* NotificationViewController.swift */; };
+		3D5F70E9C322B2657270911C /* SevenDayStressSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3502421D6F67ACA9FB62D6E9 /* SevenDayStressSection.swift */; };
+		3E6A634FF67702294E87701A /* DeveloperHarnessView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE9EA746C4352035D7D4FD10 /* DeveloperHarnessView.swift */; };
+		4B1D6F70537F359FB1B6D86B /* HeartRateDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D61E1424E02B9E798D7C849C /* HeartRateDetailView.swift */; };
+		5792A13AA596E3DBA24E61AE /* AppGroupStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7274B090DF0EBE7DC93E5D8 /* AppGroupStore.swift */; };
+		5A53A3D791CAC70FB3A9C846 /* StressSyncCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55DFB86C861E269C759C4DC0 /* StressSyncCoordinator.swift */; };
+		5A57B55D643F52E3FAA628E0 /* StressCore in Frameworks */ = {isa = PBXBuildFile; productRef = 5FB78560C0C06C03B8E3C26D /* StressCore */; };
+		5D5AFB861F1CBAE8938B3622 /* WatchEnergyPageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E1AAC113C9CB681435BE86B /* WatchEnergyPageView.swift */; };
+		6118F045406195FB43E9B528 /* EnergyDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D50A8CBFD98F6C671A7D95A /* EnergyDetailView.swift */; };
+		631E14828EED009A2B850087 /* RecoveryDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 208236FA14604F22266A3114 /* RecoveryDetailView.swift */; };
+		6EE24D43ECC5EDD8948D412C /* BreathingGuideView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12A278168C634356F11F2E83 /* BreathingGuideView.swift */; };
+		6FBCB98D841DFC5A1E31F0FD /* SleepStagesChartCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4B6D638C40F2964351ABCC7 /* SleepStagesChartCard.swift */; };
+		72F7D5DD0185D9D69D052295 /* HealthKitManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAA3438663BFB4386BCFE84B /* HealthKitManager.swift */; };
+		77A9A16FFFEC0965693D9688 /* PassiveStressWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4331DE1CD0FF76F6183AD807 /* PassiveStressWatchApp.swift */; };
+		80B2E93894C3B84C0D0E0419 /* DatePagerHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 553C5AEF8877C8A06129326B /* DatePagerHeader.swift */; };
+		85634708AC1564F68BC30F7D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2152BA1527DEDA7DFEFABDC5 /* Assets.xcassets */; };
+		859656568A3FA0417529E28A /* ChartInteractionModifiers.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B10D3DDB529D0FB64C8EFC1 /* ChartInteractionModifiers.swift */; };
+		936AFAE1D8393EBE02888EC7 /* IOSDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84581D96F3F306EA8D28ABA6 /* IOSDashboardView.swift */; };
+		97909992CEB13DDA17B55DB5 /* WatchConfigSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5084E119BF18606F890A0AD6 /* WatchConfigSync.swift */; };
+		989A59191D70C04912DE91E5 /* StressCore in Frameworks */ = {isa = PBXBuildFile; productRef = 32252390D7921E5797ABC33B /* StressCore */; };
+		9D27C48C5DEDB872CB17186B /* HealthKitManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAA3438663BFB4386BCFE84B /* HealthKitManager.swift */; };
+		A2117E7DD68F6513FC2F9A34 /* AppGroupStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7274B090DF0EBE7DC93E5D8 /* AppGroupStore.swift */; };
+		BC0122528808E2EDF24E1F9B /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B6CEDA2F76500AE73E84F8F /* SettingsView.swift */; };
+		BD85F410803CF6ED1DE07032 /* PassiveStressTrackerWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 654993CD43EE6CC2547FB59E /* PassiveStressTrackerWatch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		BE51617BDFF4D655B53B8DAC /* NightlyVitalsComparisonCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8401B41FC538A4BC15CA5594 /* NightlyVitalsComparisonCard.swift */; };
+		C218EA99296A3B852D893FFC /* MockDataSeeder.swift in Sources */ = {isa = PBXBuildFile; fileRef = A47F3036B1D6E0FE5A734CEE /* MockDataSeeder.swift */; };
+		C738D88C44B2949E038FA512 /* WatchRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E873D729B251C00CB70C05BD /* WatchRootView.swift */; };
+		D30F36BF879E69E93B4D646E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2152BA1527DEDA7DFEFABDC5 /* Assets.xcassets */; };
+		D469ECA595CC6893F87E968F /* StressChartHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 142EB47E9C67D6EDF98DA016 /* StressChartHelper.swift */; };
+		E8F5894ACB56F6DB2C3B5555 /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0302646BE3289A15402E16F /* AppTheme.swift */; };
+		E9F13A47F17A845D4F26EB67 /* StressCore in Frameworks */ = {isa = PBXBuildFile; productRef = 01F573A48F4F10EC6F5C8C45 /* StressCore */; };
+		EA2EF3A59010F90507D6D726 /* WatchConfigSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5084E119BF18606F890A0AD6 /* WatchConfigSync.swift */; };
+		FD2B95698A76D6404D1C8906 /* MockDataSeeder.swift in Sources */ = {isa = PBXBuildFile; fileRef = A47F3036B1D6E0FE5A734CEE /* MockDataSeeder.swift */; };
+		FF4ECF9B145B0F2D00566885 /* StressDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA20EA69579380626D176C12 /* StressDetailView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		40EDE9FA14E7E80680BEC9CE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 93B410B3B8EFC77E3E59866D /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 70FBC53CC39F31603AC5A415;
+			remoteInfo = PassiveStressTrackerWatch;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		644652E50EF3A5DBEFBD8C9C /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				BD85F410803CF6ED1DE07032 /* PassiveStressTrackerWatch.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		12A278168C634356F11F2E83 /* BreathingGuideView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BreathingGuideView.swift; sourceTree = "<group>"; };
+		142EB47E9C67D6EDF98DA016 /* StressChartHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StressChartHelper.swift; sourceTree = "<group>"; };
+		1B2423368FABF2A70C042C95 /* NotificationViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationViewController.swift; sourceTree = "<group>"; };
+		208236FA14604F22266A3114 /* RecoveryDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecoveryDetailView.swift; sourceTree = "<group>"; };
+		2152BA1527DEDA7DFEFABDC5 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		29EA8F7D59444179EFD3ED48 /* StressCore */ = {isa = PBXFileReference; lastKnownFileType = folder; name = StressCore; path = StressCore; sourceTree = SOURCE_ROOT; };
+		2E1AAC113C9CB681435BE86B /* WatchEnergyPageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchEnergyPageView.swift; sourceTree = "<group>"; };
+		3502421D6F67ACA9FB62D6E9 /* SevenDayStressSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SevenDayStressSection.swift; sourceTree = "<group>"; };
+		3D50A8CBFD98F6C671A7D95A /* EnergyDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EnergyDetailView.swift; sourceTree = "<group>"; };
+		4331DE1CD0FF76F6183AD807 /* PassiveStressWatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PassiveStressWatchApp.swift; sourceTree = "<group>"; };
+		5084E119BF18606F890A0AD6 /* WatchConfigSync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchConfigSync.swift; sourceTree = "<group>"; };
+		553C5AEF8877C8A06129326B /* DatePagerHeader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DatePagerHeader.swift; sourceTree = "<group>"; };
+		55DFB86C861E269C759C4DC0 /* StressSyncCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StressSyncCoordinator.swift; sourceTree = "<group>"; };
+		5B10D3DDB529D0FB64C8EFC1 /* ChartInteractionModifiers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChartInteractionModifiers.swift; sourceTree = "<group>"; };
+		5F27BA30C5570330B66651F2 /* NotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationManager.swift; sourceTree = "<group>"; };
+		654993CD43EE6CC2547FB59E /* PassiveStressTrackerWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PassiveStressTrackerWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6B6CEDA2F76500AE73E84F8F /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		8401B41FC538A4BC15CA5594 /* NightlyVitalsComparisonCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NightlyVitalsComparisonCard.swift; sourceTree = "<group>"; };
+		84581D96F3F306EA8D28ABA6 /* IOSDashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IOSDashboardView.swift; sourceTree = "<group>"; };
+		8F93A9153F526292A55DD56E /* BedtimeWrapUpExtension.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = BedtimeWrapUpExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		9444D53FB199D873DD7494EC /* WrapUpNotificationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WrapUpNotificationView.swift; sourceTree = "<group>"; };
+		A47F3036B1D6E0FE5A734CEE /* MockDataSeeder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockDataSeeder.swift; sourceTree = "<group>"; };
+		AD836DC0A8C83A0089B86688 /* StressTimelineChartView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StressTimelineChartView.swift; sourceTree = "<group>"; };
+		B4B6D638C40F2964351ABCC7 /* SleepStagesChartCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SleepStagesChartCard.swift; sourceTree = "<group>"; };
+		B7274B090DF0EBE7DC93E5D8 /* AppGroupStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppGroupStore.swift; sourceTree = "<group>"; };
+		BA4DFAE3E02E5E7205865293 /* PassiveStressTracker.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = PassiveStressTracker.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BAA3438663BFB4386BCFE84B /* HealthKitManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthKitManager.swift; sourceTree = "<group>"; };
+		C0302646BE3289A15402E16F /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
+		D041711AFEEE2061E3AC7FD4 /* DailyHistoryCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyHistoryCache.swift; sourceTree = "<group>"; };
+		D61E1424E02B9E798D7C849C /* HeartRateDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeartRateDetailView.swift; sourceTree = "<group>"; };
+		DE9EA746C4352035D7D4FD10 /* DeveloperHarnessView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeveloperHarnessView.swift; sourceTree = "<group>"; };
+		E873D729B251C00CB70C05BD /* WatchRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchRootView.swift; sourceTree = "<group>"; };
+		EA20EA69579380626D176C12 /* StressDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StressDetailView.swift; sourceTree = "<group>"; };
+		F1C786D006DBBB7250CE5BC7 /* PassiveStressTrackerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PassiveStressTrackerApp.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3E5ACF988FFA8B1B7217B6CB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E9F13A47F17A845D4F26EB67 /* StressCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8BB114792C935CBCF035A05F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				989A59191D70C04912DE91E5 /* StressCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C6F9E39400DAE95DB00591A9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5A57B55D643F52E3FAA628E0 /* StressCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0729D57E84556C11DBA55163 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				C0302646BE3289A15402E16F /* AppTheme.swift */,
+				5B10D3DDB529D0FB64C8EFC1 /* ChartInteractionModifiers.swift */,
+				D041711AFEEE2061E3AC7FD4 /* DailyHistoryCache.swift */,
+				553C5AEF8877C8A06129326B /* DatePagerHeader.swift */,
+				DE9EA746C4352035D7D4FD10 /* DeveloperHarnessView.swift */,
+				3D50A8CBFD98F6C671A7D95A /* EnergyDetailView.swift */,
+				D61E1424E02B9E798D7C849C /* HeartRateDetailView.swift */,
+				84581D96F3F306EA8D28ABA6 /* IOSDashboardView.swift */,
+				8401B41FC538A4BC15CA5594 /* NightlyVitalsComparisonCard.swift */,
+				5F27BA30C5570330B66651F2 /* NotificationManager.swift */,
+				F1C786D006DBBB7250CE5BC7 /* PassiveStressTrackerApp.swift */,
+				208236FA14604F22266A3114 /* RecoveryDetailView.swift */,
+				6B6CEDA2F76500AE73E84F8F /* SettingsView.swift */,
+				3502421D6F67ACA9FB62D6E9 /* SevenDayStressSection.swift */,
+				B4B6D638C40F2964351ABCC7 /* SleepStagesChartCard.swift */,
+				142EB47E9C67D6EDF98DA016 /* StressChartHelper.swift */,
+				EA20EA69579380626D176C12 /* StressDetailView.swift */,
+				55DFB86C861E269C759C4DC0 /* StressSyncCoordinator.swift */,
+				AD836DC0A8C83A0089B86688 /* StressTimelineChartView.swift */,
+			);
+			name = iOS;
+			path = AppSources/iOS;
+			sourceTree = "<group>";
+		};
+		13590FBF54BD6C50E9B7ADF4 /* WatchApp */ = {
+			isa = PBXGroup;
+			children = (
+				12A278168C634356F11F2E83 /* BreathingGuideView.swift */,
+				4331DE1CD0FF76F6183AD807 /* PassiveStressWatchApp.swift */,
+				2E1AAC113C9CB681435BE86B /* WatchEnergyPageView.swift */,
+				E873D729B251C00CB70C05BD /* WatchRootView.swift */,
+			);
+			name = WatchApp;
+			path = AppSources/WatchApp;
+			sourceTree = "<group>";
+		};
+		341B1D8795D1844768B810F0 /* NotificationExtension */ = {
+			isa = PBXGroup;
+			children = (
+				1B2423368FABF2A70C042C95 /* NotificationViewController.swift */,
+				9444D53FB199D873DD7494EC /* WrapUpNotificationView.swift */,
+			);
+			name = NotificationExtension;
+			path = AppSources/NotificationExtension;
+			sourceTree = "<group>";
+		};
+		559B34DAAE3CD9EAA4FBF118 = {
+			isa = PBXGroup;
+			children = (
+				0729D57E84556C11DBA55163 /* iOS */,
+				341B1D8795D1844768B810F0 /* NotificationExtension */,
+				56CE658736846ADDD3AEAA6B /* Packages */,
+				78F69349AC61CCB9AA25F991 /* Resources */,
+				901CE77FB6B7445EDBD5EDC6 /* Shared */,
+				13590FBF54BD6C50E9B7ADF4 /* WatchApp */,
+				E7093F3AFFE6A310E7C6BEE5 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		56CE658736846ADDD3AEAA6B /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				29EA8F7D59444179EFD3ED48 /* StressCore */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		78F69349AC61CCB9AA25F991 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				2152BA1527DEDA7DFEFABDC5 /* Assets.xcassets */,
+			);
+			name = Resources;
+			path = AppSources/Resources;
+			sourceTree = "<group>";
+		};
+		901CE77FB6B7445EDBD5EDC6 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				B7274B090DF0EBE7DC93E5D8 /* AppGroupStore.swift */,
+				BAA3438663BFB4386BCFE84B /* HealthKitManager.swift */,
+				A47F3036B1D6E0FE5A734CEE /* MockDataSeeder.swift */,
+				5084E119BF18606F890A0AD6 /* WatchConfigSync.swift */,
+			);
+			name = Shared;
+			path = AppSources/Shared;
+			sourceTree = "<group>";
+		};
+		E7093F3AFFE6A310E7C6BEE5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8F93A9153F526292A55DD56E /* BedtimeWrapUpExtension.appex */,
+				BA4DFAE3E02E5E7205865293 /* PassiveStressTracker.app */,
+				654993CD43EE6CC2547FB59E /* PassiveStressTrackerWatch.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		70FBC53CC39F31603AC5A415 /* PassiveStressTrackerWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 796E8AEF767C91EA76E0D6D7 /* Build configuration list for PBXNativeTarget "PassiveStressTrackerWatch" */;
+			buildPhases = (
+				332266EF670B582180A45D4D /* Sources */,
+				DEBD9B672F13245AB08CD494 /* Resources */,
+				C6F9E39400DAE95DB00591A9 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PassiveStressTrackerWatch;
+			packageProductDependencies = (
+				5FB78560C0C06C03B8E3C26D /* StressCore */,
+			);
+			productName = PassiveStressTrackerWatch;
+			productReference = 654993CD43EE6CC2547FB59E /* PassiveStressTrackerWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
+		AB097D8D410076DC3C2EFC0D /* BedtimeWrapUpExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5A2CC422379B0CA814FE0C0F /* Build configuration list for PBXNativeTarget "BedtimeWrapUpExtension" */;
+			buildPhases = (
+				FDD5C51A631298D67170D889 /* Sources */,
+				8BB114792C935CBCF035A05F /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BedtimeWrapUpExtension;
+			packageProductDependencies = (
+				32252390D7921E5797ABC33B /* StressCore */,
+			);
+			productName = BedtimeWrapUpExtension;
+			productReference = 8F93A9153F526292A55DD56E /* BedtimeWrapUpExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		D12D2A893850C1BE69752760 /* PassiveStressTracker */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CC86DD41F23995529BBAF25A /* Build configuration list for PBXNativeTarget "PassiveStressTracker" */;
+			buildPhases = (
+				7AB99055553C48DB49F9E28E /* Sources */,
+				D95499610B9665D6C76D1EC7 /* Resources */,
+				3E5ACF988FFA8B1B7217B6CB /* Frameworks */,
+				644652E50EF3A5DBEFBD8C9C /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				ACBF12B2A3E1ABD0FE4F9BD1 /* PBXTargetDependency */,
+			);
+			name = PassiveStressTracker;
+			packageProductDependencies = (
+				01F573A48F4F10EC6F5C8C45 /* StressCore */,
+			);
+			productName = PassiveStressTracker;
+			productReference = BA4DFAE3E02E5E7205865293 /* PassiveStressTracker.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		93B410B3B8EFC77E3E59866D /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					70FBC53CC39F31603AC5A415 = {
+						DevelopmentTeam = YOUR_TEAM_ID;
+					};
+					AB097D8D410076DC3C2EFC0D = {
+						DevelopmentTeam = YOUR_TEAM_ID;
+					};
+					D12D2A893850C1BE69752760 = {
+						DevelopmentTeam = YOUR_TEAM_ID;
+					};
+				};
+			};
+			buildConfigurationList = 1FF91D3CF3156F940570C9B4 /* Build configuration list for PBXProject "PassiveStressTracker" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 559B34DAAE3CD9EAA4FBF118;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				9CE155D6ECCDB374FFD24400 /* XCLocalSwiftPackageReference "StressCore" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = E7093F3AFFE6A310E7C6BEE5 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D12D2A893850C1BE69752760 /* PassiveStressTracker */,
+				70FBC53CC39F31603AC5A415 /* PassiveStressTrackerWatch */,
+				AB097D8D410076DC3C2EFC0D /* BedtimeWrapUpExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D95499610B9665D6C76D1EC7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				85634708AC1564F68BC30F7D /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DEBD9B672F13245AB08CD494 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D30F36BF879E69E93B4D646E /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		332266EF670B582180A45D4D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				271C3BACBC155B2B4C326BE5 /* AppGroupStore.swift in Sources */,
+				6EE24D43ECC5EDD8948D412C /* BreathingGuideView.swift in Sources */,
+				9D27C48C5DEDB872CB17186B /* HealthKitManager.swift in Sources */,
+				FD2B95698A76D6404D1C8906 /* MockDataSeeder.swift in Sources */,
+				77A9A16FFFEC0965693D9688 /* PassiveStressWatchApp.swift in Sources */,
+				97909992CEB13DDA17B55DB5 /* WatchConfigSync.swift in Sources */,
+				5D5AFB861F1CBAE8938B3622 /* WatchEnergyPageView.swift in Sources */,
+				C738D88C44B2949E038FA512 /* WatchRootView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7AB99055553C48DB49F9E28E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A2117E7DD68F6513FC2F9A34 /* AppGroupStore.swift in Sources */,
+				E8F5894ACB56F6DB2C3B5555 /* AppTheme.swift in Sources */,
+				859656568A3FA0417529E28A /* ChartInteractionModifiers.swift in Sources */,
+				022C7A7944E3D1C738E256A3 /* DailyHistoryCache.swift in Sources */,
+				80B2E93894C3B84C0D0E0419 /* DatePagerHeader.swift in Sources */,
+				3E6A634FF67702294E87701A /* DeveloperHarnessView.swift in Sources */,
+				6118F045406195FB43E9B528 /* EnergyDetailView.swift in Sources */,
+				72F7D5DD0185D9D69D052295 /* HealthKitManager.swift in Sources */,
+				4B1D6F70537F359FB1B6D86B /* HeartRateDetailView.swift in Sources */,
+				936AFAE1D8393EBE02888EC7 /* IOSDashboardView.swift in Sources */,
+				C218EA99296A3B852D893FFC /* MockDataSeeder.swift in Sources */,
+				BE51617BDFF4D655B53B8DAC /* NightlyVitalsComparisonCard.swift in Sources */,
+				32E60F28B9D35BDCEE8CE6BB /* NotificationManager.swift in Sources */,
+				1C9D5F09EF68B99ACE6E57F5 /* PassiveStressTrackerApp.swift in Sources */,
+				631E14828EED009A2B850087 /* RecoveryDetailView.swift in Sources */,
+				BC0122528808E2EDF24E1F9B /* SettingsView.swift in Sources */,
+				3D5F70E9C322B2657270911C /* SevenDayStressSection.swift in Sources */,
+				6FBCB98D841DFC5A1E31F0FD /* SleepStagesChartCard.swift in Sources */,
+				D469ECA595CC6893F87E968F /* StressChartHelper.swift in Sources */,
+				FF4ECF9B145B0F2D00566885 /* StressDetailView.swift in Sources */,
+				5A53A3D791CAC70FB3A9C846 /* StressSyncCoordinator.swift in Sources */,
+				1CBA03F9CDD2FBF56964E6AB /* StressTimelineChartView.swift in Sources */,
+				EA2EF3A59010F90507D6D726 /* WatchConfigSync.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FDD5C51A631298D67170D889 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5792A13AA596E3DBA24E61AE /* AppGroupStore.swift in Sources */,
+				3811044BE0ED03BC82C814B3 /* NotificationViewController.swift in Sources */,
+				21CB9EB79CB0B690F3CA15CC /* WrapUpNotificationView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		ACBF12B2A3E1ABD0FE4F9BD1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 70FBC53CC39F31603AC5A415 /* PassiveStressTrackerWatch */;
+			targetProxy = 40EDE9FA14E7E80680BEC9CE /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		19C2AA71EEF4E26E3AB0484D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Config/PassiveStressTracker.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = "Config/PassiveStressTracker-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "生理節律";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.yourname.passivestress;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		1D6DE740E3D88572D1EACFE3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Config/PassiveStressTrackerWatch.entitlements;
+				INFOPLIST_FILE = "Config/PassiveStressTrackerWatch-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "生理節律";
+				PRODUCT_BUNDLE_IDENTIFIER = com.yourname.passivestress.watchkitapp;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		26D828AD997776FB6BE4178A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Config/PassiveStressTracker.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = "Config/PassiveStressTracker-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "生理節律";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.yourname.passivestress;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		35C98D2B275D3C7C5A30B42C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/BedtimeWrapUpExtension.entitlements;
+				INFOPLIST_FILE = "Config/BedtimeWrapUpExtension-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "睡前節律預覽";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.yourname.passivestress.BedtimeWrapUpExtension;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		370307CF353CBA76E3AEC273 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = YOUR_TEAM_ID;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = targeted;
+				SWIFT_VERSION = 5.0;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		5D0A4F05AED81F16B96877EE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = YOUR_TEAM_ID;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = targeted;
+				SWIFT_VERSION = 5.0;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		81CD92A149464CD9D221AFF6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Config/PassiveStressTrackerWatch.entitlements;
+				INFOPLIST_FILE = "Config/PassiveStressTrackerWatch-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "生理節律";
+				PRODUCT_BUNDLE_IDENTIFIER = com.yourname.passivestress.watchkitapp;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		CDC4B344A19A8367D36E325B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/BedtimeWrapUpExtension.entitlements;
+				INFOPLIST_FILE = "Config/BedtimeWrapUpExtension-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "睡前節律預覽";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.yourname.passivestress.BedtimeWrapUpExtension;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1FF91D3CF3156F940570C9B4 /* Build configuration list for PBXProject "PassiveStressTracker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5D0A4F05AED81F16B96877EE /* Debug */,
+				370307CF353CBA76E3AEC273 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		5A2CC422379B0CA814FE0C0F /* Build configuration list for PBXNativeTarget "BedtimeWrapUpExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CDC4B344A19A8367D36E325B /* Debug */,
+				35C98D2B275D3C7C5A30B42C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		796E8AEF767C91EA76E0D6D7 /* Build configuration list for PBXNativeTarget "PassiveStressTrackerWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				81CD92A149464CD9D221AFF6 /* Debug */,
+				1D6DE740E3D88572D1EACFE3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CC86DD41F23995529BBAF25A /* Build configuration list for PBXNativeTarget "PassiveStressTracker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				26D828AD997776FB6BE4178A /* Debug */,
+				19C2AA71EEF4E26E3AB0484D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		9CE155D6ECCDB374FFD24400 /* XCLocalSwiftPackageReference "StressCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = StressCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		01F573A48F4F10EC6F5C8C45 /* StressCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = StressCore;
+		};
+		32252390D7921E5797ABC33B /* StressCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = StressCore;
+		};
+		5FB78560C0C06C03B8E3C26D /* StressCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = StressCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 93B410B3B8EFC77E3E59866D /* Project object */;
+}
